@@ -1,0 +1,7 @@
+langchain
+langchain-community
+chromadb
+ollama
+pypdf
+python-dotenv
+loguru
